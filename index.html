@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NayePankh Foundation | Youth-Led NGO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background decorative blur orbs for fancy glassmorphism effects -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <!-- Glassmorphic Navigation Header -->
+    <header>
+        <div class="logo">Naye<span>Pankh</span></div>
+        <nav>
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#initiatives" class="nav-link">Our Focus</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                <span class="mode-icon">🌙</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero / Showcase Section -->
+    <section id="home" class="hero">
+        <div class="hero-card">
+            <span class="badge">Est. 2020 • UP Govt Registered</span>
+            <h1>Giving Wings to <br><span class="gradient-text">The Underprivileged</span></h1>
+            <p>Founded by Prashant Shukla, NayePankh Foundation is a prominent, youth-led NGO dedicated to changing lives on the ground through direct social action.</p>
+            <div class="hero-actions">
+                <a href="#initiatives" class="btn btn-primary">Our Initiatives</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with Legal Highlights -->
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>Who We Are</h2>
+            <p>A transparent, high-impact youth movement driving sustainable welfare change.</p>
+        </div>
+        <div class="about-container">
+            <div class="glass-card trust-card">
+                <div class="badge-accent">80G & 12A Certified</div>
+                <h3>Official Transparency</h3>
+                <p>Registered under the UP government in India, our certifications offer credible validation for donors and partners aiming to make tax-exempt contributions to credible grassroots welfare.</p>
+            </div>
+            <div class="glass-card description-card">
+                <h3>Our Vision</h3>
+                <p>We harness the raw power and enthusiasm of student volunteers and the youth generation to eliminate institutional resource disparity across marginalized sectors in India.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Pillars / Initiatives Section -->
+    <section id="initiatives" class="initiatives">
+        <div class="section-title">
+            <h2>Our Core Pillars</h2>
+            <p>Four structural focal points defining our everyday mission work.</p>
+        </div>
+        <div class="fancy-grid">
+            <div class="interactive-card">
+                <div class="card-icon">📚</div>
+                <h3>Education</h3>
+                <p>Providing basic primary education materials, training toolkits, and mentorship guidance to children lacking institutional access.</p>
+            </div>
+            <div class="interactive-card">
+                <div class="card-icon">🍲</div>
+                <h3>Food Security</h3>
+                <p>Organizing routine local nourishment operations and food distribution camps to eliminate localized starvation cycles.</p>
+            </div>
+            <div class="interactive-card">
+                <div class="card-icon">👕</div>
+                <h3>Clothing Drives</h3>
+                <p>Collecting, sorting, and delivering clean, protective garments to roadside families exposed to harsh seasonal elements.</p>
+            </div>
+            <div class="interactive-card">
+                <div class="card-icon">🩺</div>
+                <h3>Sanitary Awareness</h3>
+                <p>Distributing female hygiene packs and running community workshops to eliminate historical stigmas associated with menstrual health.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="glass-card form-container">
+            <h2>Get In Touch</h2>
+            <p>Reach out to collaborate, volunteer, or support our operations.</p>
+            <form class="fancy-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out to NayePankh!');">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder=" " required>
+                    <label for="name">Your Full Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder=" " required>
+                    <label for="email">Your Email Address</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder=" " rows="4" required></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Fancy Footer -->
+    <footer>
+        <p>&copy; 2026 NayePankh Foundation. Registered Non-Profit Organization.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
